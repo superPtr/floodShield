@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "234947479642",
+    "project_id": "floodshield-f0433",
+    "storage_bucket": "floodshield-f0433.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:234947479642:android:aafca53a5760ba48e0f063",
+        "android_client_info": {
+          "package_name": "com.example.floodshield"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqf_LsxQCgdPsG7w3Vun7ZeXk1OXdxmdU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
